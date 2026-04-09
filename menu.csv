@@ -1,0 +1,23 @@
+category,id,name,price,emoji
+Burgers,B01,Classic Zinger,350,🍔
+Burgers,B02,Double Zinger,490,🍔
+Burgers,B03,Crispy Burger,320,🍔
+Burgers,B04,Spicy Burger,370,🌶
+Burgers,B05,Tower Burger,550,🏰
+Burgers,B06,Chicken Fillet,280,🍔
+Fries,F01,Regular Fries,150,🍟
+Fries,F02,Large Fries,220,🍟
+Fries,F03,Loaded Fries,320,🧀
+Fries,F04,Peri Peri Fries,250,🌶
+Fries,F05,Cheese Fries,290,🧀
+Drinks,D01,Cola Regular,100,🥤
+Drinks,D02,Cola Large,150,🥤
+Drinks,D03,7Up Regular,100,🥤
+Drinks,D04,7Up Large,150,🥤
+Drinks,D05,Water Bottle,60,💧
+Drinks,D06,Juice Box,80,🧃
+Deals,DL01,Deal 1 - 1 Burger+Fries+Drink,550,🎁
+Deals,DL02,Deal 2 - 2 Burgers+Fries+2Drinks,950,🎁
+Deals,DL03,Family Deal - 4 Burgers+2LFries+4Drinks,1800,👨‍👩‍👧‍👦
+Deals,DL04,Student Deal - Burger+Fries,450,🎓
+Deals,DL05,Midnight Deal - 2 Zingers+2Drinks,750,🌙
