@@ -1,56 +1,24 @@
-# 🍗 CRISPY POS — Setup Guide
+# CRISPY POS
 
-## Files:
-- `index.html` — Main POS app (browser mein kholo)
-- `menu.csv` — Menu items (Excel/Notepad se edit karo)
-- `google_apps_script.js` — Google Sheets backend code
+A browser-based Point of Sale system designed for fast food restaurants. No installation or build process required — open the HTML file in any browser and it works.
 
----
+## Features
 
-## SETUP — 3 Steps
+- Menu management via CSV file (edit with any spreadsheet application)
+- Order cart with category-based menu browsing
+- Thermal receipt printing — customer bill and kitchen slip
+- Offline-first architecture using localStorage
+- Optional Google Sheets sync via Apps Script webhook
+- Shift management with daily order numbering
+- Configurable shop settings (name, address, phone, tax rate)
 
-### Step 1: POS Chalao
-1. `index.html` aur `menu.csv` ko ek hi folder mein rakho
-2. `index.html` browser mein open karo (Chrome recommended)
-3. Done! Immediately use kar sakte ho
+## How to Use
 
-### Step 2: Menu Edit Karo
-`menu.csv` ko Excel ya Notepad mein open karo:
-```
-category, id, name, price, emoji
-Burgers,  B01, Classic Zinger, 350, 🍔
-```
-- **category**: Tab ka naam (Burgers, Fries, etc.)
-- **id**: Unique code (B01, F02, etc.)
-- **name**: Item ka naam
-- **price**: Rs. mein (numbers only)
-- **emoji**: Optional icon
+1. Open `index.html` in a web browser
+2. The default menu loads automatically
+3. Edit `menu.csv` to customise your menu items
+4. For Google Sheets integration, deploy `google_apps_script.js` as a web app and paste the URL in Settings
 
-Save karo → Browser refresh karo → Menu update ho jata hai!
+## Tech
 
-### Step 3: Google Sheets Sync (Optional)
-1. Google Sheets kholo → Extensions → Apps Script
-2. `google_apps_script.js` ka poora code paste karo
-3. Deploy → New Deployment → Web App
-4. Execute as: **Me** | Who has access: **Anyone**
-5. Deploy → URL copy karo
-6. POS mein top-right ⚙ Settings → "Google Sheets URL" mein paste karo
-7. Save → Ab har order automatically Sheets mein jayega!
-
----
-
-## PRINTING
-- **PLACE ORDER & PRINT** dabao
-- Browser ka print dialog khulega
-- 2 pages print honge:
-  - **Page 1**: Customer Bill (receipt)
-  - **Page 2**: Kitchen Slip (staff ke liye)
-- Thermal printer pe **80mm** paper set karo
-
----
-
-## TIPS
-- Offline bhi kaam karta hai (local storage use karta hai)
-- Internet aane pe pending orders auto-sync ho jaate hain
-- Sync badge pe click karke manually bhi sync kar sakte ho
-- Settings mein shop name, address, phone change karo
+Vanilla HTML, CSS, JavaScript — no frameworks. Google Sheets API via Apps Script.
